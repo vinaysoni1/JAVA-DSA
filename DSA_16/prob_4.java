@@ -2,6 +2,8 @@ import java.util.Scanner;
 
 public class prob_4 {
 
+    // Write 2 functions => decimalToBinary() & binaryToDecimal() to convert a
+    // number from one number system to another.
     static void BinaryToDecimal(int a) {
 
         int decimal = 0;
@@ -18,14 +20,14 @@ public class prob_4 {
 
     static void DecimalToBinary(int b) {
 
-        int binary =0; 
+        int binary = 0;
         int pow = 1;
 
-        while (b>0) {
-            int rem = b%2;
-            binary = binary+ rem*pow;
-            pow=pow*10;
-            b=b/2;
+        while (b > 0) {
+            int rem = b % 2;
+            binary = binary + rem * pow;
+            pow = pow * 10;
+            b = b / 2;
         }
         System.out.println("Binary Number is: " + binary);
     }
