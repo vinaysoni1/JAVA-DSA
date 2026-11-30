@@ -14,7 +14,7 @@ public class Que_1 {
         }
     }
     public static void main(String[] args) {
-        String str = "abc";
+        String str = "123";
         printPerm(str, " ");
     }
 }
