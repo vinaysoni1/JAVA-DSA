@@ -1,4 +1,5 @@
 class Solution {
+    // suduko solver
     public static boolean isSafe(char[][] board, int row, int col, int number) {
 
         // col
