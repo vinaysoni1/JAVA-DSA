@@ -1,4 +1,5 @@
 class Merged_Sort {
+    // Merged Sort
     public static void conquer(int arr[], int si, int mid, int ei) {
         int merged[] = new int[ei - si + 1];
         int idx1 = si;
