@@ -1,0 +1,6 @@
+Static Keyword 
+Static can be : 
+1.  Variable (also known as a class variable)
+2.  Method (also known as a class method)
+3.  Block
+4.  Nested class
