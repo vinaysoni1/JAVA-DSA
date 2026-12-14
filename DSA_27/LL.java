@@ -59,10 +59,25 @@ public class LL {
 
     public static void main(String[] args) {
         LL list = new LL();
-        list.addFirst(1);
-        list.addFirst(2);
-        list.addFirst(3);
-        list.addFirst(4);
+
+        // add first
+        // list.addFirst(1);
+        // list.addFirst(2);
+        // list.addFirst(3);
+        // list.addFirst(4);
+        // list.printList();
+
+        // add last
+        // list.addLast(0);
+        list.addLast(1);
+        list.addLast(2);
+        list.addLast(3);
+        list.printList();
+
+        list.addFirst(0);
+        list.printList();
+
+        list.addLast(4);
         list.printList();
     }
 }
