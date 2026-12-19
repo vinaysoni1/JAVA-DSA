@@ -1,5 +1,10 @@
 public class Delete_FL_LL {
     Node head;
+    private int size;
+
+    Delete_FL_LL() {  //constructer method
+        this.size = 0;
+    }
 
     class Node {
         int data;
@@ -8,6 +13,7 @@ public class Delete_FL_LL {
         Node(int data) {
             this.data = data;
             this.next = null;
+            size++;
         }
 
     }
@@ -59,19 +65,23 @@ public class Delete_FL_LL {
 
     // delete first
     public void deleteFirst() {
+        // corner case
         if (head == null) {
             System.out.println("List is empty");
             return;
         }
+        size--;
         head = head.next;
     }
 
     // delete last
     public void deleteLast() {
+        // corner case
         if (head == null) {
             System.out.println("List is empty");
             return;
         }
+        size--;
         if (head.next == null) {
             head = null;
             return;
@@ -83,6 +93,10 @@ public class Delete_FL_LL {
             secondLast = secondLast.next;
         }
         secondLast.next = null;
+    }
+
+    public int getSize() {  //size method
+        return size;
     }
 
     public static void main(String[] args) {
@@ -99,9 +113,14 @@ public class Delete_FL_LL {
         // list.deleteFirst();
         // list.printList();
 
-        // delete last 
+        // delete last
         list.deleteLast();
         list.printList();
+
+        System.out.println(list.getSize());
+
+        list.addFirst(5);
+        System.out.println(list.getSize());
 
     }
 }
