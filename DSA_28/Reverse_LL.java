@@ -62,26 +62,28 @@ public class Reverse_LL {
         return size;
     }
 
-    public void reverseLL(){
+    public void reverseLL() {
 
-        if(head==null || head.next==null){
-            return ;
+        if (head == null || head.next == null) {
+            return;
         }
-        Node prevNode=head;
+        Node prevNode = head;
         Node currNode = head.next;
 
-        while (currNode!=null) {
+        while (currNode != null) {
             Node nextNode = currNode.next;
-            currNode.next=prevNode;
+            currNode.next = prevNode;
 
-
-            //  update
-            prevNode=currNode;
-            currNode=nextNode;
+            // update
+            prevNode = currNode;
+            currNode = nextNode;
         }
-        head.next=null;
-        head=prevNode;
+        head.next = null;
+        head = prevNode;
     }
+
+
+
     public static void main(String[] args) {
         Reverse_LL list = new Reverse_LL();
 
