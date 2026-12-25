@@ -1,12 +1,12 @@
 public class LL_Cycle {
-     Node head;
+     ListNode head;
     int size;
 
-    class Node {
+    class ListNode {
         int data;
-        Node next;
+        ListNode next;
 
-        Node(int data) {
+        ListNode(int data) {
             this.data = data;
             this.next = null;
         }
@@ -15,7 +15,7 @@ public class LL_Cycle {
 
     // add first node
     public void addFirst(int data) {
-        Node newNode = new Node(data);
+        ListNode newNode = new ListNode(data);
         if (head == null) {
             head = newNode;
             return;
@@ -27,14 +27,14 @@ public class LL_Cycle {
     // add last
 
     public void addLast(int data) {
-        Node newNode = new Node(data);
+        ListNode newNode = new ListNode(data);
         if (head == null) {
             head = newNode;
             return;
         }
 
         // Traverse
-        Node currNode = head;
+        ListNode currNode = head;
         while (currNode.next != null) {
             currNode = currNode.next;
 
@@ -49,7 +49,7 @@ public class LL_Cycle {
             return;
         }
 
-        Node currNode = head;
+        ListNode currNode = head;
         while (currNode != null) {
             System.out.print(currNode.data + "->");
             currNode = currNode.next;
@@ -57,9 +57,9 @@ public class LL_Cycle {
         }
         System.out.println("NULL");
     }
-     public boolean hasCycle(Node head) {
-        Node slow = head;
-        Node fast = head;
+     public boolean hasCycle(ListNode head) {
+        ListNode slow = head;
+        ListNode fast = head;
 
         while (fast!=null && fast.next !=null) {
             slow=slow.next;
