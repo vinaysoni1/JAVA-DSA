@@ -59,6 +59,12 @@ public class Reverse_LL_2 {
     }
 
      public Node reverseBetween(Node head, int left, int right) {
+
+        // base case
+        if(head== null && left==right){
+            return head;
+
+        }
         Node dummy = new Node(0);
         dummy.next=head;
         Node prev = dummy;
@@ -90,10 +96,6 @@ public class Reverse_LL_2 {
 
         list.head = list.reverseBetween(list.head, 2,4);
         list.printList();
-
-       
-
-        
 
     }
 }
