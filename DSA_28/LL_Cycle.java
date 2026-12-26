@@ -56,6 +56,7 @@ public class LL_Cycle {
 
         }
         System.out.println("NULL");
+        // currNode=head;
     }
      public boolean hasCycle(ListNode head) {
         ListNode slow = head;
