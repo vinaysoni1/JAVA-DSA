@@ -63,26 +63,27 @@ public class swap_Node_LL {
     // }
 
     // Swap Nodes in Pairs
-    public ListNode swapNodes(ListNode head, int k) {
-            ListNode  dummy= new ListNode(0);
+    public ListNode swaNodes(ListNode head, int k) {
+        ListNode first = head;
+        ListNode second = head;
 
-            dummy.next = head;
-            ListNode prev=dummy;
+        // find kth node
+        for (int i = 1; i < k; i++) {
+            first = first.next;
+        }
 
-            while (prev.next != null && prev.next.next !=null) {
-                ListNode first= prev.next;
-                ListNode second = first.next;
+        ListNode NewFast = first;
 
-                // swap
-                first.next=second.next;
-                second.next=first;
-                prev.next=second;
+        while (NewFast.next != null) {
+            NewFast = NewFast.next;
+            second = second.next;
+        }
+        int temp = first.data;
+        first.data = second.data;
+        second.data = temp;
 
-                // update prev
-                prev=first;
-            }
-            return dummy.next;
-        
+        return head;
+
     }
 
     public static void main(String[] args) {
@@ -94,8 +95,9 @@ public class swap_Node_LL {
         list.addLast(4);
         list.printList();
 
-      list.head= list.swapNodes(list.head, 2);
-       list.printList();
+        list.head = list.swaNodes(list.head, 2);
+        list.printList();
 
     }
+
 }
